@@ -162,5 +162,3 @@ or if the python script as an executable.
 
 ## Audio Test Files
 The ```audio_test_files``` directory contains the audio files that were used to validate the various tests within the script.
-
-## TODO's
